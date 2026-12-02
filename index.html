@@ -101,5 +101,12 @@ const cures = [
 '호와 쿠레아',
 '모리아 루루카'
 ];
-location.href='https://namu.wiki/w/'+cures[Math.floor(Math.random()*cures.length)];
-">내 운명의 프리큐어는?</a>
+
+const chosen = cures[Math.floor(Math.random() * cures.length)];
+
+window.location.replace(
+  "https://namu.wiki/w/" + encodeURIComponent(chosen)
+);
+</script>
+</body>
+</html>
