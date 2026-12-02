@@ -107,8 +107,12 @@ const cures = [
 '호와 쿠레아',
 '모리아 루루카'
 ];
+let chosen = localStorage.getItem("myPrecure");
 
-const chosen = cures[Math.floor(Math.random() * cures.length)];
+if (!chosen) {
+  chosen = cures[Math.floor(Math.random() * cures.length)];
+  localStorage.setItem("myPrecure", chosen);
+}
 
 window.location.replace(
   "https://namu.wiki/w/" + encodeURIComponent(chosen)
